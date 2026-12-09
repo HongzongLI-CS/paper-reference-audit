@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文参考文献逐条核验"
+  short_description: "用 Ego 核对文献与出版记录，按原引用键导出需替换的 BibTeX 条目"
+  default_prompt: "用 $paper-reference-audit 逐条核验这篇论文的参考文献，并输出保留原引用键的替换 .bib。"
