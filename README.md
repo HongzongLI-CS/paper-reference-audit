@@ -2,6 +2,8 @@
 
 **用 Ego 为论文逐条查证参考文献，用原引用键把修正带回 LaTeX。**
 
+> **开始在线核验前，请先安装 Ego Lite 浏览器。** Agent 通过 `ego-browser` 技能操作浏览器。你可以把下方安装指令发给 Agent，让它检查并补齐依赖。[下载 Ego Lite 浏览器（官网）](https://lite.ego.app/)
+
 一条引文的 DOI 能打开，作者名单、版本和页码仍可能有误。把论文 PDF、LaTeX 工程或参考文献清单交给你的 AI Agent，`paper-reference-audit` 会按原稿顺序逐条检索，在每条记录旁列出原文、差异和可点击的核验来源。需要修稿时，再说一句「输出需要替换的 bib」即可。
 
 ## 安装
@@ -9,7 +11,7 @@
 把下面这句话发给你使用的、支持 Agent Skills 的 AI Agent 即可。
 
 ```text
-请从 https://github.com/HongzongLI-CS/paper-reference-audit 安装论文参考文献核验技能 paper-reference-audit，并确认安装成功。
+请从 https://github.com/HongzongLI-CS/paper-reference-audit 安装 paper-reference-audit。请同时检查 Ego Lite 浏览器和 ego-browser 技能，缺少时按官网 https://lite.ego.app/ 的指引补装，最后确认能用 Ego 打开网页。
 ```
 
 ## 看一条核验结果
@@ -42,4 +44,4 @@
 
 长清单可以整理为可检索的本地 HTML 报告。核验过的记录可在后续修稿中复用。[技能说明](SKILL.md) · [BibTeX 验证脚本](scripts/validate_replacements.py)
 
-在线检索使用 Ego Lite 和 `ego-browser` 技能。运行附带的 BibTeX 验证脚本时需要 Python 3 和 `bibtex`。[Ego Lite](https://lite.ego.app/)
+运行附带的 BibTeX 验证脚本时需要 Python 3 和 `bibtex`。
